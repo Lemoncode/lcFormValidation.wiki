@@ -84,9 +84,9 @@ B)
 
 Proposal for Case A)
 
-![ActionsProposal2.png](https://bitbucket.org/repo/946LLa/images/actionproposala.png)
+![ActionsProposal2.png](https://github.com/Lemoncode/lcFormValidation/wiki/resources/actionproposala.png)
 
 Proposal for Case B)
 
-![ActionsProposal2.png](https://bitbucket.org/repo/946LLa/images/actionproposalb.png)
+![ActionsProposal2.png](https://github.com/Lemoncode/lcFormValidation/wiki/resources/actionproposalb.png)
 

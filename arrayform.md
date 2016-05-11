@@ -74,13 +74,13 @@ By using this approach, we can just reuse all the existing plumbing / infraestru
 Sample forms A) complex case, B) simpler one 
 
 A)
-![Complex case](./resources/NewMockup1.png)
-![New Mockup 1.png](https://bitbucket.org/repo/946LLa/images/3822966591-New%20Mockup%201.png)
+
+![Complex case](https://github.com/Lemoncode/lcFormValidation/wiki/resources/NewMockup1.png)
 
 B)
 
 
-![New Mockup 1 copy.png](https://bitbucket.org/repo/946LLa/images/895124089-New%20Mockup%201%20copy.png)
+![New Mockup 1 copy.png](https://github.com/Lemoncode/lcFormValidation/wiki/resources/NewMockup2.png)
 
 Proposal for Case A)
 

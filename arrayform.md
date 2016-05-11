@@ -84,9 +84,9 @@ B)
 
 Proposal for Case A)
 
-![ActionsProposal.png](https://bitbucket.org/repo/946LLa/images/1018434944-ActionsProposal.png)
+![ActionsProposal2.png](https://bitbucket.org/repo/946LLa/images/actionproposala.png)
 
 Proposal for Case B)
 
-![ActionsProposal2.png](https://bitbucket.org/repo/946LLa/images/4005884451-ActionsProposal2.png)
+![ActionsProposal2.png](https://bitbucket.org/repo/946LLa/images/actionproposalb.png)
 

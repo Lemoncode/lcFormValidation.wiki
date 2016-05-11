@@ -74,6 +74,7 @@ By using this approach, we can just reuse all the existing plumbing / infraestru
 Sample forms A) complex case, B) simpler one 
 
 A)
+[Complex case](./Resources/NewMockup1.png)
 ![New Mockup 1.png](https://bitbucket.org/repo/946LLa/images/3822966591-New%20Mockup%201.png)
 
 B)
